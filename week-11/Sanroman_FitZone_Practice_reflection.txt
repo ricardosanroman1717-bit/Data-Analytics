@@ -1,0 +1,23 @@
+1. I noticed that Sale Amount was blank in Power Query even though the Excel sheet had formulas. I recalculated it by multiplying Unit Price by Units Sold. I also filtered out 31 negative prices, which removed all 17 invalid store IDs.
+
+2. I used Product ID to look up the 29 missing categories in the Products table. This kept those sales in the totals and assigned them to the right categories.
+
+3. The store dates were numbers, while online orders had separate year, month and day columns. I converted both to dates and kept the sales tables separate. My Total Sales measure adds Sale Amount and Order Total, so I could keep their original names.
+
+4. The Excel workbook already had separate columns. For the text file, I used the pipe symbol to split the fields, removed the extra lines, promoted the headers and trimmed the spaces.
+
+5. My model has eight tables. DateTable and Products connect to both sales tables. Store Locations connects to in-store sales, and Regional Management filters stores and online orders by state. The product reference connects to Products, and Membership Tiers stays separate.
+
+6. My Total Sales measure uses the same calculation on every visual. If I dragged Sale Amount onto a chart by itself, I would leave out online sales.
+
+7. Marking the date table tells Power BI which column to use as the calendar for time calculations. This gives both sales channels the same timeline and lets me compare monthly sales and year-to-date totals.
+
+8. Electronics & Tech led with $69,782. That makes sense to me because the two highest-selling products by revenue were the Portable Bluetooth Speaker and the GPS Running Watch.
+
+9. January and October were strong in both years. Sales peaked in October 2024 at $15,261 and were lowest in February 2024 at $4,963. New Year's fitness goals might help explain January, but I'd need more data to confirm that.
+
+10. Ohio led both channels. It generated $63,708 in store sales and received 60 online orders.
+
+11. I'd highlight that the top 10 fitness products brought in $102,055, about 40% of total sales. I'd check stock levels for those products before the busiest months.
+
+12. I'd like to know whether our best-selling products also earn the most profit. I'd need product costs, shipping expenses and returns to answer that.
